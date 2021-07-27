@@ -20,7 +20,9 @@
 
 ## Docker
 
-Two containers are defined in docker-compose.yml: MIST-backend and MIST-db. MIST-backend is synced with src, and MIST-db is postgres docker image. The two are connected with an internal docker bridge. Docker is instructed to ignore the node_modules folder, so on the host machine there should be no node_modules folder.
+Two containers are defined in [docker-compose.yml](../blob/main/backend/docker-compose.yml): MIST-backend and MIST-db. 
+- MIST-backend is synced with [src](../blob/main/backend/src), and MIST-db is built with the postgres docker image. The two are connected with an internal docker bridge. 
+- Docker is instructed to ignore the node_modules folder, so on the host machine there is no node_modules folder.
 
 ## Express
 
