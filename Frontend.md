@@ -20,16 +20,16 @@ We're using v.4 because v.5 breaks things and nobody wants to fix it
 
 # Source
 
-### Various Pages ([pages](../blob/main/frontend/src/pages))
+### Various Pages ([src/pages](../blob/main/frontend/src/pages))
 
 (stub)
 
-### GUI workspace ([workspace](../blob/main/frontend/src/workspace))
+### GUI workspace ([src/workspace](../blob/main/frontend/src/workspace))
 
 (stub)
 
 
-### Expert UI ([expert](../blob/main/frontend/src/expert))
+### Expert UI ([src/expert](../blob/main/frontend/src/expert))
 
 (stub)
 
