@@ -1,4 +1,5 @@
-Technologies Used (for the exhaustive list of packages please refer to [package.json](../blob/main/frontend/package.json):
+# Technologies Used
+(for the exhaustive list of packages please refer to [package.json](../blob/main/frontend/package.json))
 - [Bootstrap](https://github.com/twbs/bootstrap)
 We're using v.4 because v.5 breaks things and nobody wants to fix it
 - [Konva](https://github.com/konvajs/konva) - for the GUI workspace
