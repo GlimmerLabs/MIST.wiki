@@ -7,7 +7,6 @@
 - [PostgreSQL](https://github.com/brianc/node-postgres) - Database (SQL)
 - [Passport](https://github.com/jaredhanson/passport) - Authentication
 - [Cors](https://github.com/expressjs/cors) - Cross origin resource sharing
-### Utilities
 - [bcrypt](https://github.com/pyca/bcrypt) - password hashing
 - [cookie](https://github.com/expressjs/cookie-parser) - populate req.cookies
 - [nodemailer](https://github.com/nodemailer/nodemailer) - send email verification emails
