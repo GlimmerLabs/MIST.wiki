@@ -27,7 +27,7 @@ Two containers are defined in docker-compose.yml: MIST-backend and MIST-db. MIST
 
 - server.js handles initialization (cors & session). 
 - route.js sets up the routes with API.
-- The API files serves as a level of abstraction between HTTP requests and DB, although at this point the req object is requested by the DB methods. (next step would be changing that from requiring 'req' to {'user', 'email', ...etc})
+- The API files serves as a level of abstraction between HTTP requests and DB, although at this point the req object is requested by the DB methods. (A potential next step would be changing the parameter from 'req' to {'user', 'email', ...etc})
 
 ## DB
 - All the methods contain pure SQL queries without an ORM. Instead of structuring it like a class similar to ORM, we went with exporting all the functions one by one. The schemas of all the data can be found in the setup script inside [scripts](../blob/main/backend/src/db/scripts).
