@@ -1,6 +1,6 @@
 Welcome to the MIST Developer Wiki.
 
-- [Installation](Installation)
+- Installation: Follow [README.md](../blob/main/README.md)!
 - [Frontend](Frontend)
     - [Technologies](Frontend#Technologies_used)
     - [Source](Frontend#Source)
