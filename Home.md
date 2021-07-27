@@ -1,3 +1,5 @@
-Welcome to the MIST wiki!
+Welcome to the MIST Developer Wiki.
 
-Check out the installation page, the maintenance page, and so on and so forth.
+- [Installation](Installation)
+- [Frontend](Frontend)
+- [Backend](Backend)
