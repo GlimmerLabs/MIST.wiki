@@ -1,6 +1,6 @@
 # Technologies Used
 - Docker
-## Node
+### Node
 (for the exhaustive list of packages please refer to [package.json](../blob/main/backend/package.json))
 - [Express](https://github.com/expressjs/express) - Node.js framework
     - [Express Session](https://github.com/expressjs/session) - handles cookie
