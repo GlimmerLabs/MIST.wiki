@@ -13,7 +13,7 @@ We're using v.4 because v.5 breaks things and nobody wants to fix it
  - [React Spring](https://github.com/pmndrs/react-spring) - for animation
  - [React Icons](https://github.com/react-icons/react-icons) - for (surprise surprise) icons
  - [React Editext](https://github.com/alioguzhan/react-editext) - for something in Profile Navigation [ProfileNavigation.js](../blob/main/frontend/src/pages/ProfileNavigation.js) (idk why a whole package is needed for one component and at this point I'm too afraid to ask :chris_pratt_face:)
-- [Testing Library]
+- Testing Library
  - [React](https://github.com/testing-library/react-testing-library)
  - [user-event](https://github.com/testing-library/user-event)
  - [jest-dom](https://github.com/testing-library/jest-dom)
