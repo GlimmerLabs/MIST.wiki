@@ -19,4 +19,18 @@ We're using v.4 because v.5 breaks things and nobody wants to fix it
     - [jest-dom](https://github.com/testing-library/jest-dom)
 
 # Source
-(incoming...)
+
+### Various Pages ([pages](../blob/main/frontend/src/pages))
+
+(stub)
+
+### GUI workspace ([workspace](../blob/main/frontend/src/workspace))
+
+(stub)
+
+
+### Expert UI ([expert](../blob/main/frontend/src/expert))
+
+(stub)
+
+
